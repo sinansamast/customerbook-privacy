@@ -31,11 +31,11 @@
 <p><a href="#en">English version below</a></p>
 
 <h1>Folyo — Gizlilik Politikası</h1>
-<p class="date">Yürürlük tarihi: 8 Ekim 2026</p>
+<p class="date">Yürürlük tarihi: 24 Aralık 2026</p>
 
 <p>
-  Bu politika, <strong>Folyo</strong> Android uygulaması için
-  geçerlidir (paket adı: <code>com.sinansamast.folyo</code>).
+  Bu politika, <strong>Folyo</strong> Android ve iOS uygulaması için
+  geçerlidir (paket / bundle kimliği: <code>com.sinansamast.folyo</code>).
 </p>
 
 <h2>Kısaca</h2>
@@ -64,6 +64,10 @@
       birlikte kendi Google hesabınıza yedekleyebilir. Bu yedekleme
       Android'in bir özelliğidir ve cihaz ayarlarınızdan yönetilir;
       geliştirici bu yedeğe erişemez.</li>
+  <li><strong>iPhone / iPad yedeklemesi:</strong> iCloud ya da bilgisayar
+      yedeklemesi açıksa iOS, uygulama verilerini kendi yedeğinize
+      ekleyebilir. Yedek cihaz ayarlarınızdan yönetilir; geliştirici bu
+      yedeğe erişemez.</li>
   <li><strong>Excel / CSV içe aktarma:</strong> Seçtiğiniz dosya yalnızca
       cihazınızda okunur ve kayıtlara dönüştürülür; hiçbir yere
       gönderilmez.</li>
@@ -88,7 +92,7 @@
   toplar:
 </p>
 <ul>
-  <li><strong>Reklam kimliği</strong> (Android Advertising ID) — cihaza ait,
+  <li><strong>Reklam kimliği</strong> (Android Advertising ID; iOS'ta yalnızca izin verirseniz IDFA) — cihaza ait,
       sıfırlanabilir bir tanımlayıcı</li>
   <li><strong>Yaklaşık konum</strong> — IP adresinden çıkarılan ülke/bölge
       düzeyinde bilgi (uygulama konum izni istemez)</li>
@@ -118,10 +122,12 @@
   Android'de <em>Ayarlar → Güvenlik ve gizlilik → Diğer gizlilik ayarları →
   Reklamlar</em> yolunu izleyerek reklam kimliğinizi sıfırlayabilir veya
   tamamen silebilirsiniz. (Menü adları Android sürümüne ve üreticiye göre
-  değişebilir.)
+  değişebilir.) iPhone ve iPad'de izni <em>Ayarlar → Gizlilik ve Güvenlik →
+  İzleme</em> bölümünden istediğiniz zaman geri alabilirsiniz.
 </p>
 
 <h2>İzinler ve neden gerekli oldukları</h2>
+<p>Android:</p>
 <ul>
   <li><strong>İnternet</strong> (<code>INTERNET</code>) ve <strong>ağ
       durumu</strong> (<code>ACCESS_NETWORK_STATE</code>) — reklamların
@@ -138,6 +144,11 @@
 <p>
   Bu izinlerin hiçbiri sizden onay istemez; uygulama kişi listesi, konum,
   kamera, mikrofon ya da dosyalarınıza genel erişim izni istemez.
+</p>
+<p>
+  iOS'ta tek izin penceresi, reklamlar için gösterilebilen <strong>izleme
+  izni</strong>dir. Reddederseniz uygulama aynı şekilde çalışır; Google'a
+  IDFA gönderilmez.
 </p>
 
 <h2>Çocuklar</h2>
@@ -160,10 +171,10 @@
 <hr>
 
 <h1 id="en">Folyo — Privacy Policy</h1>
-<p class="date">Effective date: 8 October 2026</p>
+<p class="date">Effective date: 24 December 2026</p>
 
 <p>
-  This policy applies to the <strong>Folyo</strong> Android application (package name:
+  This policy applies to the <strong>Folyo</strong> application for Android and iOS (package / bundle ID:
   <code>com.sinansamast.folyo</code>).
 </p>
 
@@ -191,6 +202,9 @@
       device, Android may back up the app's data to your own Google account
       together with your other apps. This is an Android feature managed in
       your device settings; the developer cannot access that backup.</li>
+  <li><strong>iPhone / iPad backup:</strong> If iCloud or computer backup is
+      enabled, iOS may include the app's data in your own backup. It is
+      managed in your device settings; the developer cannot access it.</li>
   <li><strong>Excel / CSV import:</strong> The file you choose is read only
       on your device and converted into records; it is not transmitted
       anywhere.</li>
@@ -214,7 +228,7 @@
   ads:
 </p>
 <ul>
-  <li><strong>Advertising ID</strong> — a resettable, device-scoped identifier</li>
+  <li><strong>Advertising ID</strong> (Android Advertising ID; on iOS the IDFA, only if you allow it) — a resettable, device-scoped identifier</li>
   <li><strong>Approximate location</strong> — country/region level, derived
       from the IP address (the app requests no location permission)</li>
   <li><strong>Device and app information</strong> — device model, OS
@@ -241,10 +255,13 @@
 <p>
   On Android, go to <em>Settings → Security &amp; privacy → More privacy
   settings → Ads</em> to reset or delete your advertising ID. (Menu names
-  vary by Android version and manufacturer.)
+  vary by Android version and manufacturer.) On iPhone and iPad you can
+  withdraw permission at any time under <em>Settings → Privacy &amp; Security
+  → Tracking</em>.
 </p>
 
 <h2>Permissions and why they are needed</h2>
+<p>Android:</p>
 <ul>
   <li><strong>Internet</strong> (<code>INTERNET</code>) and <strong>network
       state</strong> (<code>ACCESS_NETWORK_STATE</code>) — to load ads. The
@@ -261,6 +278,11 @@
 <p>
   None of these permissions prompts you; the app does not request access
   to your contacts, location, camera, microphone or files in general.
+</p>
+<p>
+  On iOS the only permission prompt is the <strong>tracking
+  permission</strong> that may be shown for ads. If you decline, the app works
+  the same and no IDFA is sent to Google.
 </p>
 
 <h2>Children</h2>
